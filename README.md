@@ -122,42 +122,6 @@ Well-done:
 в любом другом интерфейсе без изменений.
 
 
-ИСПОЛЬЗУЕМЫЕ МАТЕРИАЛЫ
-======================
-
-- Функция-генератор. Оператор yield.
-  https://proproprogs.ru/python_base/python3-funkciya-generator-operator-yield
-
-- Выражения генераторы.
-  https://proproprogs.ru/python_base/python3-vyrazheniya-generatory
-
-- Функция map. Примеры её использования.
-  https://proproprogs.ru/python_base/python3-funkciya-map-primery-ee-ispolzovaniya
-
-- Функция filter для отбора значений итерируемых объектов.
-  https://proproprogs.ru/python_base/python3-funkciya-filter-dlya-otbora-znacheniy-iteriruemyh-obektov
-
-- Функция zip. Примеры использования.
-  https://proproprogs.ru/python_base/python3-funkciya-zip-primery-ispolzovaniya
-
-- Аргумент key для сортировки коллекций по ключу.
-  https://proproprogs.ru/python_base/python3-argument-key-dlya-sortirovki-kollekciy-po-klyuchu
-
-- Функции isinstance и type для проверки типов данных.
-  https://proproprogs.ru/python_base/python3-funkcii-isinstance-i-type-dlya-proverki-tipov-dannyh
-
-- Функции all и any. Примеры их использования.
-  https://proproprogs.ru/python_base/python3-funkcii-all-i-any-primery-ih-ispolzovaniya
-
-- Functional Programming HOWTO.
-  https://docs.python.org/3/howto/functional.html
-
-- Sorting Techniques.
-  https://docs.python.org/3/howto/sorting.html
-
-- Учебник PySide6.
-  https://fadeevlecturer.github.io/python_lectures/notebooks/qt/basics.html
-
 
 ССЫЛКА НА РЕПОЗИТОРИЙ
 =====================
